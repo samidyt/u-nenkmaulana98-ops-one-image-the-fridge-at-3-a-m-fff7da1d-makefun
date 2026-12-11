@@ -143,11 +143,14 @@ def main():
         d.rectangle([70, top + 18, 954, top + 22], fill=SHELF_SIDE)
 
     # ================= TOP SHELF: milk guard + guilty cake ============
-    # --- egg carton (far left, plain) --------------------------------
+    # --- egg carton (far left): the eggs slept through the whole thing ---
     rr(d, [96, 252, 236, 300], 10, fill=(196, 190, 170))
     for ex in (124, 166, 208):
         ell(d, [ex - 16, 228, ex + 16, 258], fill=(250, 246, 232),
             outline=(200, 192, 170), width=2)
+    # sleepy closed eyes on the middle egg
+    d.arc([158, 238, 168, 248], start=20, end=160, fill=INK, width=3)
+    d.arc([170, 238, 180, 248], start=20, end=160, fill=INK, width=3)
 
     # --- milk carton standing guard ------------------------------------
     mx0, mx1, my0, my1 = 300, 408, 150, 300
